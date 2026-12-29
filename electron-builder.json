@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "br.com.lembretesrapidos.desktop",
+  "productName": "Lembretes Rápidos",
+  "copyright": "Copyright © 2026 Lembretes Rápidos",
+  "directories": {
+    "buildResources": "build",
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "build/icon.ico",
+    "build/icon-256.png",
+    "build/icon.png",
+    "build/tray.png",
+    "build/tray-16.png",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "build",
+      "to": "build",
+      "filter": ["*.ico", "*.png", "*.svg"]
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "build/icon.ico",
+    "artifactName": "Lembretes-Rapidos-Setup-${version}.${ext}",
+    "publisherName": "Lembretes Rápidos",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Lembretes Rápidos",
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeaderIcon": "build/icon.ico",
+    "deleteAppDataOnUninstall": false,
+    "runAfterFinish": true,
+    "language": "1046",
+    "menuCategory": "Lembretes Rápidos"
+  },
+  "portable": {
+    "artifactName": "Lembretes-Rapidos-Portable-${version}.${ext}",
+    "icon": "build/icon.ico"
+  }
+}

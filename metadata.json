@@ -1,0 +1,6 @@
+{
+  "name": "Lembretes Rápidos",
+  "description": "Aplicativo desktop Windows em Electron para lembretes rápidos com identidade visual de megafone, bandeja do sistema, inicialização automática, agendamento confiável e alertas em primeiro plano com som.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
